@@ -1,0 +1,10 @@
+services:
+  backend:
+    image: jeesusbock/comp-be
+    ports:
+      - 8080:8080
+  frontend:
+    image: jeesusbock/comp-fe
+    ports:
+      - 5001:5001
+    
