@@ -17,7 +17,6 @@ services:
       - POSTGRES_PASSWORD=example
   frontend:
     image: jeesusbock/comp-fe
-    build: ../example-app/frontend
   nginx:
     image: nginx
     restart: unless-stopped
