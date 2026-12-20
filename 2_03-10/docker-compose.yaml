@@ -21,3 +21,10 @@ services:
     image: jeesusbock/comp-fe
     ports:
       - 5001:5001
+  nginx:
+    image: nginx
+    restart: unless-stopped
+    ports:
+      - 8000:80
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
