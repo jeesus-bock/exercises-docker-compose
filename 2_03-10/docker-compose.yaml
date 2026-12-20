@@ -1,4 +1,8 @@
 services:
+  db:
+    image: postgres:18
+    environment:
+      - POSTGRES_PASSWORD=example
   redis:
     image: redis
   backend:
@@ -6,10 +10,11 @@ services:
     environment:
       - REQUEST_ORIGIN=http://localhost:5001
       - REDIS_HOST=redis
+      - POSTGRES_HOST=db
+      - POSTGRES_PASSWORD=example
     ports:
       - 8080:8080
   frontend:
     image: jeesusbock/comp-fe
     ports:
       - 5001:5001
-    
