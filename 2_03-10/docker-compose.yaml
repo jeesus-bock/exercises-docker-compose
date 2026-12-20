@@ -1,8 +1,11 @@
 services:
   db:
     image: postgres:18
+    restart: unless-stopped
     environment:
       - POSTGRES_PASSWORD=example
+    volumes:
+      - ./database:/var/lib/postgresql
   redis:
     image: redis
   backend:
