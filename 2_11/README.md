@@ -1,0 +1,1 @@
+Basically I took a 4 year old repository of mine to containerize the NATS service for my little client proof-of-concept Go app. While doing that, noticed there's also a NATS client/tool image and added note about that too on the README.md and https://github.com/jpesonen81/nats-exp
